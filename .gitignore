@@ -1,0 +1,26 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+ENV/
+
+# PyCharm / IDE
+.idea/
+*.iml
+*.swp
+*.swo
+.vscode/
+
+
+
+# Графики и данные
+*.png
+*.jpg
+*.csv
+*.pkl
+
+# OS
+.DS_Store
+Thumbs.db
