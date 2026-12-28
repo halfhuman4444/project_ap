@@ -26,3 +26,4 @@ ENV/
 Thumbs.db
 
 .venv39
+!docs/*.png
